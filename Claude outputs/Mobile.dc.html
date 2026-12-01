@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>네일요 모바일 첫 화면</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&amp;family=Shrikhand&amp;family=Noto+Sans+KR:wght@400;500;700&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#3B2A20}a:hover{color:#2A7F7A}
+.sunburst-m{background:radial-gradient(circle at 50% 70%, #F3E9D2 0 70px, transparent 220px), repeating-conic-gradient(from 0deg at 50% 70%, #E8A33D 0deg 7deg, #F3E9D2 7deg 14deg)}
+.stripes{background:linear-gradient(#D9622B 0 33.33%, #E8A33D 33.33% 66.66%, #2A7F7A 66.66% 100%)}
+.btn{transition:transform .08s ease, box-shadow .08s ease}
+.btn:active{transform:translate(3px,3px);box-shadow:1px 1px 0 #3B2A20 !important}
+:focus-visible{outline:3px solid #2A7F7A;outline-offset:3px}
+@media (prefers-reduced-motion: reduce){.btn{transition:none}}
+</style>
+</helmet>
+<div style="position: relative; width: 390px; height: 844px; overflow: hidden; background: #F3E9D2; color: #3B2A20; font-family: 'Noto Sans KR', sans-serif; display: flex; flex-direction: column">
+<header style="display: flex; align-items: center; justify-content: space-between; padding: 12px 18px; border-bottom: 2px solid #3B2A20">
+<span style="font-family: 'Shrikhand', cursive; font-size: 24px; color: #D9622B; text-shadow: 2px 2px 0 #3B2A20">Nailyo</span>
+<button aria-label="메뉴 열기" style="width: 44px; height: 44px; border: 2px solid #3B2A20; border-radius: 12px; background: #F3E9D2; box-shadow: 3px 3px 0 #3B2A20; display: flex; align-items: center; justify-content: center">
+<svg aria-hidden="true" width="20" height="20" viewBox="0 0 20 20"><path d="M2 5 H18 M2 10 H18 M2 15 H18" stroke="#3B2A20" stroke-width="2.5" stroke-linecap="round"></path></svg>
+</button>
+</header>
+<section class="sunburst-m" style="padding: 22px 20px 20px; display: flex; flex-direction: column; gap: 14px; border-bottom: 2px solid #3B2A20">
+<span style="align-self: flex-start; background: #F3E9D2; border: 2px solid #3B2A20; border-radius: 999px; padding: 4px 12px; font-weight: 700; font-size: 12px; box-shadow: 2px 2px 0 #3B2A20">수원역 13번 출구 바로 앞</span>
+<h1 style="margin: 0; line-height: 1; display: flex; flex-direction: column">
+<span style="font-family: 'Black Han Sans', sans-serif; font-size: 72px; font-weight: 400; text-shadow: 4px 4px 0 #D97B8F">네일요</span>
+<span style="font-family: 'Shrikhand', cursive; font-size: 44px; font-weight: 400; color: #D9622B; text-shadow: 3px 3px 0 #3B2A20; transform: rotate(-4deg); transform-origin: left; margin-top: 4px">Nailyo!</span>
+</h1>
+<p style="margin: 0; align-self: flex-start; font-size: 15px; font-weight: 700; background: #F3E9D2; border: 2px solid #3B2A20; padding: 3px 8px">이달의 아트 &amp; 연장 전문 네일샵</p>
+<div style="display: flex; justify-content: center">
+<svg aria-hidden="true" viewBox="0 0 300 220" style="width: 300px; height: 220px">
+<path d="M40 220 V130 A110 110 0 0 1 260 130 V220 Z" fill="#D9622B" stroke="#3B2A20" stroke-width="3"></path>
+<path d="M58 220 V130 A92 92 0 0 1 242 130 V220 Z" fill="#E8A33D" stroke="#3B2A20" stroke-width="3"></path>
+<path d="M76 220 V130 A74 74 0 0 1 224 130 V220 Z" fill="#2A7F7A" stroke="#3B2A20" stroke-width="3"></path>
+<path d="M92 220 V130 A58 58 0 0 1 208 130 V220 Z" fill="#F3E9D2" stroke="#3B2A20" stroke-width="3"></path>
+<g stroke="#3B2A20" stroke-width="3">
+<rect x="134" y="104" width="30" height="40" rx="5" fill="#3B2A20"></rect>
+<rect x="128" y="142" width="42" height="10" rx="3" fill="#E8A33D"></rect>
+<rect x="114" y="150" width="70" height="66" rx="16" fill="#D97B8F"></rect>
+<circle cx="149" cy="184" r="16" fill="#F3E9D2"></circle>
+</g>
+<path d="M142 184 l7 -11 l7 11 l-7 11 Z" fill="#D9622B"></path>
+<g transform="translate(36 60)" stroke="#3B2A20" stroke-width="2.5"><circle cx="0" cy="-14" r="10" fill="#D97B8F"></circle><circle cx="13" cy="-4" r="10" fill="#D97B8F"></circle><circle cx="8" cy="12" r="10" fill="#D97B8F"></circle><circle cx="-8" cy="12" r="10" fill="#D97B8F"></circle><circle cx="-13" cy="-4" r="10" fill="#D97B8F"></circle><circle cx="0" cy="0" r="8" fill="#E8A33D"></circle></g>
+<g fill="#F3E9D2" stroke="#3B2A20" stroke-width="2.5" stroke-linejoin="round"><path d="M258 34 Q261 50 277 53 Q261 56 258 72 Q255 56 239 53 Q255 50 258 34 Z"></path><path d="M210 66 Q212 74 220 76 Q212 78 210 86 Q208 78 200 76 Q208 74 210 66 Z"></path></g>
+</svg>
+</div>
+<a href="#booking" class="btn" style="text-decoration: none; text-align: center; background: #E8A33D; color: #3B2A20; font-weight: 700; font-size: 18px; padding: 15px 20px; border: 2px solid #3B2A20; border-radius: 999px; box-shadow: 5px 5px 0 #3B2A20">네이버 예약하기 →</a>
+<span style="font-size: 11px; text-align: center">※ 네이버 예약 링크 준비 중</span>
+</section>
+<div class="stripes" aria-hidden="true" style="height: 22px; border-bottom: 2px solid #3B2A20"></div>
+<section style="padding: 18px 20px; display: flex; flex-direction: column; gap: 10px">
+<span style="font-family: 'Black Han Sans', sans-serif; font-size: 24px">디자이너 선생님 5명</span>
+<div style="display: flex; gap: 8px; flex-wrap: wrap">
+<span style="font-size: 13px; font-weight: 700; padding: 6px 12px; border: 2px solid #3B2A20; border-radius: 999px; background: #D97B8F">수아</span>
+<span style="font-size: 13px; font-weight: 700; padding: 6px 12px; border: 2px solid #3B2A20; border-radius: 999px; background: #E8A33D">현경</span>
+<span style="font-size: 13px; font-weight: 700; padding: 6px 12px; border: 2px solid #3B2A20; border-radius: 999px; background: #F3E9D2">소현</span>
+<span style="font-size: 13px; font-weight: 700; padding: 6px 12px; border: 2px solid #3B2A20; border-radius: 999px; background: #E8A33D">유리</span>
+<span style="font-size: 13px; font-weight: 700; padding: 6px 12px; border: 2px solid #3B2A20; border-radius: 999px; background: #D97B8F">원장</span>
+</div>
+</section>
+<!-- 모바일 하단 고정 CTA -->
+<nav aria-label="빠른 예약" style="position: absolute; left: 0; right: 0; bottom: 0; background: #3B2A20; padding: 12px 14px 22px; display: flex; gap: 10px">
+<a href="#booking" class="btn" style="flex: 2 1 0; text-decoration: none; text-align: center; background: #E8A33D; color: #3B2A20; font-weight: 700; font-size: 17px; padding: 14px 10px; border: 2px solid #F3E9D2; border-radius: 999px; box-shadow: 3px 3px 0 #F3E9D2">예약하기</a>
+<a href="#call" class="btn" style="flex: 1 1 0; text-decoration: none; text-align: center; background: #F3E9D2; color: #3B2A20; font-weight: 700; font-size: 15px; padding: 14px 10px; border: 2px solid #F3E9D2; border-radius: 999px; box-shadow: 3px 3px 0 #D97B8F">전화 (준비 중)</a>
+</nav>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>

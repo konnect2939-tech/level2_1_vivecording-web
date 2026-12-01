@@ -1,0 +1,185 @@
+@import "tailwindcss" source(none);
+@source "./index.template.html";
+/* {{img:...|클래스|...}} 문법의 클래스는 생성된 결과물에서 수집 */
+@source "../index.html";
+@source "../partials";
+@source "../scripts";
+@source "../js";
+
+/* 레트로 디자인 토큰: 5색 + 크림만 (기본 팔레트 제거) */
+@theme {
+  --color-*: initial;
+  --color-cream: #F3E9D2;
+  --color-choc: #3B2A20;
+  --color-mustard: #E8A33D;
+  --color-burnt: #D9622B;
+  --color-rose: #D97B8F;
+  --color-teal: #2A7F7A;
+  --color-white: #FFFFFF;
+
+  --font-sans: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  --font-display: "Black Han Sans", "Pretendard Variable", sans-serif;
+  --font-retro: "Shrikhand", "Black Han Sans", serif;
+
+  --animate-slow-spin: slow-spin 40s linear infinite;
+  @keyframes slow-spin { to { transform: rotate(360deg); } }
+  --shadow-hard: 4px 4px 0 #3B2A20;
+  --shadow-hard-sm: 2px 2px 0 #3B2A20;
+}
+
+@layer base {
+  .font-display { font-weight: 400; letter-spacing: -0.01em; }
+  .font-retro { font-weight: 400; }
+  :focus-visible { outline: 3px solid var(--color-teal); outline-offset: 3px; }
+}
+
+@layer components {
+  /* 은은한 종이 질감 (SVG noise, 투명도 4%) */
+  .paper { position: relative; isolation: isolate; }
+  .paper::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    opacity: 0.04;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+
+  /* 썬버스트 (방사형 빛줄기) */
+  .sunburst {
+    position: absolute;
+    inset: 0;
+    background: repeating-conic-gradient(from 0deg at 70% 45%, rgb(232 163 61 / 0.35) 0deg 9deg, transparent 9deg 18deg);
+    -webkit-mask-image: radial-gradient(circle at 70% 45%, #000 0 30%, transparent 62%);
+    mask-image: radial-gradient(circle at 70% 45%, #000 0 30%, transparent 62%);
+  }
+  @media (max-width: 767px) {
+    .sunburst {
+      background: repeating-conic-gradient(from 0deg at 50% 75%, rgb(232 163 61 / 0.35) 0deg 9deg, transparent 9deg 18deg);
+      -webkit-mask-image: radial-gradient(circle at 50% 75%, #000 0 25%, transparent 55%);
+      mask-image: radial-gradient(circle at 50% 75%, #000 0 25%, transparent 55%);
+    }
+  }
+
+  /* 3색 레트로 줄무늬 띠 */
+  .retro-stripes {
+    height: 18px;
+    background: linear-gradient(
+      to bottom,
+      var(--color-burnt) 0 4px, transparent 4px 7px,
+      var(--color-mustard) 7px 11px, transparent 11px 14px,
+      var(--color-teal) 14px 18px
+    );
+  }
+
+  /* 하프톤 도트 */
+  .halftone {
+    background-image: radial-gradient(var(--color-rose) 2px, transparent 2.5px);
+    background-size: 12px 12px;
+    opacity: 0.55;
+  }
+  .halftone-light {
+    background-image: radial-gradient(rgb(243 233 210 / 0.35) 1.6px, transparent 2px);
+    background-size: 10px 10px;
+  }
+
+  .eyebrow { @apply font-retro text-2xl text-burnt; }
+  .section-title { @apply mt-1 text-4xl sm:text-5xl; }
+
+  .card { @apply rounded-3xl border-2 border-choc bg-cream shadow-hard; }
+  .tag { @apply rounded-full border-2 border-choc px-3 py-1 text-choc; }
+  .pending { @apply inline-block rounded-full border-2 border-dashed border-choc px-3 py-0.5 text-sm font-bold; }
+
+  /* 버튼: 알약 + 누르면 그림자 줄며 눌림 */
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-full border-2 border-choc px-6 py-3 font-extrabold shadow-hard transition duration-150;
+  }
+  .btn:hover { transform: translate(-1px, -1px); box-shadow: 5px 5px 0 var(--color-choc); }
+  .btn:active { transform: translate(2px, 2px); box-shadow: 2px 2px 0 var(--color-choc); }
+  .btn-primary { @apply bg-mustard text-choc; }
+  .btn-ghost { @apply bg-cream text-choc; }
+  .btn-teal { @apply bg-teal text-white; }
+  .btn-disabled { @apply cursor-not-allowed text-sm opacity-70 shadow-none; }
+  .btn-disabled:hover, .btn-disabled:active { transform: none; box-shadow: none; }
+
+  .nav-link { @apply rounded-full px-3 py-1.5 transition duration-150 hover:bg-mustard/40; }
+
+  /* 탭 */
+  .tab {
+    @apply flex flex-1 cursor-pointer flex-col items-center rounded-2xl border-2 border-choc bg-cream px-3 py-2.5 font-retro text-xl text-choc shadow-hard-sm transition duration-150 sm:text-2xl;
+  }
+  .tab:hover { @apply bg-mustard/40; }
+  .tab[aria-selected="true"] { @apply bg-teal text-white shadow-hard; transform: translate(-1px, -1px); }
+  .tab-sub { @apply font-sans text-xs font-bold; }
+
+  /* 다방 메뉴판 */
+  .menu-board {
+    @apply min-h-60 rounded-3xl border-2 border-choc bg-cream p-6 shadow-hard sm:p-8;
+    outline: 2px dashed rgb(59 42 32 / 0.35);
+    outline-offset: -12px;
+  }
+  .menu-row { @apply flex items-baseline gap-2 py-2.5 text-base sm:text-lg; }
+  .menu-name { @apply font-bold; }
+  .menu-leader { @apply min-w-6 flex-1 border-b-[3px] border-dotted border-choc/50; }
+  .menu-price { @apply font-extrabold tabular-nums whitespace-nowrap; }
+  @media (max-width: 479px) {
+    .menu-row-multi { flex-wrap: wrap; }
+    .menu-row-multi .menu-price { width: 100%; text-align: right; }
+  }
+
+  /* 디자이너: 아치형 창문 + 스탬프 */
+  .designer-grid { @apply flex flex-wrap justify-center gap-6; }
+  .designer-card {
+    @apply flex w-full max-w-[21rem] flex-col rounded-[2rem] sm:max-w-none border-2 border-choc bg-cream shadow-hard transition duration-200 sm:w-[calc(50%-0.75rem)] lg:w-[calc(33.333%-1rem)];
+  }
+  .designer-card:hover { transform: translate(-2px, -2px); box-shadow: 6px 6px 0 var(--color-choc); }
+  .designer-card:hover .arch img { transform: scale(1.04); }
+  .arch {
+    @apply relative mx-5 mt-5 aspect-[5/6] overflow-hidden rounded-t-full border-2 border-choc p-2;
+  }
+  .arch img { @apply rounded-t-full border-2 border-choc transition duration-300; }
+  .stamp {
+    @apply absolute -bottom-4 right-2 flex size-20 rotate-[-10deg] flex-col items-center justify-center text-choc;
+  }
+
+  /* 스티커 (제공 일러스트) */
+  .sticker { @apply pointer-events-none absolute z-10 h-auto select-none; filter: drop-shadow(2px 3px 0 rgb(59 42 32 / 0.25)); }
+
+  /* 액자 (Hero 일러스트) */
+  .frame { @apply relative rounded-3xl border-2 border-choc bg-cream p-3 shadow-hard; }
+
+  .icon-btn { @apply grid size-10 place-items-center rounded-full border-2 border-choc bg-cream shadow-hard-sm transition duration-150 hover:bg-rose/40; }
+
+  .halftone-dark {
+    background-image: radial-gradient(rgb(59 42 32 / 0.08) 1.6px, transparent 2px);
+    background-size: 14px 14px;
+  }
+
+  /* 오시는 길: 3단계 경로 */
+  .route { counter-reset: none; }
+  .route-step { @apply relative flex gap-4 pb-8 last-of-type:pb-0; }
+  .route-step:not(:last-of-type)::before {
+    content: "";
+    @apply absolute bottom-0 left-[1.65rem] top-14 border-l-[3px] border-dashed border-choc/60;
+  }
+  .route-dot { @apply grid size-14 shrink-0 place-items-center rounded-full border-2 border-choc text-choc shadow-hard-sm; }
+  .route-no { @apply font-retro text-lg text-teal; }
+  .route-title { @apply font-display text-2xl leading-tight; }
+  .route-desc { @apply mt-1 leading-relaxed; }
+
+  .info-icon { @apply grid size-11 shrink-0 place-items-center rounded-2xl border-2 border-choc bg-mustard text-choc; }
+  .copy-btn {
+    @apply mt-2 inline-flex cursor-pointer items-center gap-1.5 rounded-full border-2 border-choc bg-cream px-3 py-1 text-sm font-bold transition duration-150 hover:bg-mustard/40;
+  }
+
+  .htmx-added { opacity: 0; }
+  .htmx-settling > * { transition: opacity 250ms ease; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+  .btn:hover, .btn:active, .tab[aria-selected="true"] { transform: none; }
+}
+
+html { scroll-behavior: smooth; }

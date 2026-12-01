@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{name}} {{name_en}} | 수원역 13번 출구 앞 네일샵 · 이달의 아트 · 연장 네일</title>
+  <meta name="description" content="수원역 아이메카 네일요. {{specialty_text}} 전문. 젤 원컬러 {{gel_price}}, 이달의 아트 {{art_hand_range}}. 영업시간 {{hours_text}}.">
+  <meta property="og:title" content="{{name}} {{name_en}} | 수원역 아이메카 네일샵">
+  <meta property="og:description" content="{{specialty_text}} 전문 · 수원역 13번 출구 바로 앞">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="{{hero_src}}">
+  <meta name="theme-color" content="#F3E9D2">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="preload" as="image" href="{{logo_src}}" type="image/webp">
+  {{font_links}}
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="dist/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/htmx.org@2.0.4/dist/htmx.min.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body class="paper min-h-dvh bg-cream font-sans text-choc antialiased pb-24 md:pb-0">
+  <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-full focus:bg-cream focus:px-4 focus:py-2 focus:border-2 focus:border-choc">본문으로 건너뛰기</a>
+
+  <!-- 상단 네비 -->
+  <header class="sticky top-0 z-40 border-b-2 border-choc bg-cream/95">
+    <nav class="mx-auto flex max-w-6xl items-center justify-between gap-3 px-4 py-2" aria-label="주요 메뉴">
+      <a href="#top" class="shrink-0">{{img:images/stickers/logo-full.webp|네일요 NAILYO 홈|h-10 w-auto sm:h-11|eager}}</a>
+      <ul class="hidden items-center gap-1 font-semibold md:flex">
+        <li><a class="nav-link" href="#designers">디자이너</a></li>
+        <li><a class="nav-link" href="#menu">메뉴·가격</a></li>
+        <li><a class="nav-link" href="#art">이달의 아트</a></li>
+        <li><a class="nav-link" href="#visit">오시는 길</a></li>
+      </ul>
+      <div class="flex items-center gap-2">
+        <a href="{{insta_url}}" target="_blank" rel="noopener" class="icon-btn" aria-label="네일요 인스타그램 {{insta_handle}}">{{insta_icon}}</a>
+        <a href="{{booking_url}}" target="_blank" rel="noopener" class="btn btn-primary !px-4 !py-2 text-sm">예약하기</a>
+      </div>
+    </nav>
+    <div class="retro-stripes" aria-hidden="true"></div>
+  </header>
+
+  <main id="main">
+    <!-- 1. Hero -->
+    <section id="top" class="relative overflow-hidden">
+      <div class="sunburst" aria-hidden="true"></div>
+      <div class="relative mx-auto grid max-w-6xl items-center gap-10 px-4 pb-16 pt-8 md:grid-cols-[1.05fr_1fr] md:pb-20 md:pt-14">
+        <div class="relative">
+          <p class="inline-flex items-center gap-1.5 rounded-full border-2 border-choc bg-cream px-3 py-1 text-sm font-bold shadow-hard-sm">
+            {{pin_icon}} 수원역 13번 출구 바로 앞 · 아이메카
+          </p>
+          <h1 class="mt-5">
+            {{img:images/stickers/logo-full.webp|네일요 NAILYO|w-72 -rotate-2 drop-shadow-[4px_4px_0_#3B2A20] sm:w-[26rem]|eager}}
+          </h1>
+          <p class="mt-5 text-2xl font-extrabold sm:text-3xl">이달의 아트 · 연장 네일 전문</p>
+          <p class="mt-2 max-w-md text-base leading-relaxed sm:text-lg">매달 새로 나오는 아트부터 튼튼한 연장까지, 다섯 명의 선생님이 손끝 취향을 맞춰 드려요.</p>
+          <div class="mt-7 flex flex-wrap items-center gap-3">
+            <a href="{{booking_url}}" target="_blank" rel="noopener" class="btn btn-primary text-lg">{{calendar_icon}} 네이버 예약하기</a>
+            <a href="#menu" class="btn btn-ghost">가격표 보기</a>
+          </div>
+          <ul class="mt-6 flex flex-wrap gap-2 text-sm font-bold" aria-label="대표 가격">
+            <li class="tag bg-cream">젤 원컬러 {{gel_price}}</li>
+            <li class="tag bg-mustard">이달의 아트 {{art_hand_from}}~</li>
+            <li class="tag bg-rose">연장 10P {{ext_price}}</li>
+          </ul>
+          {{img:images/stickers/sparkle-teal.webp||sticker -right-2 top-24 hidden w-8 md:block}}
+        </div>
+
+        <!-- 디자이너 단체 일러스트 (액자) -->
+        <div class="relative mx-auto w-full max-w-sm md:max-w-md">
+          <div class="absolute inset-0 -rotate-6 rounded-3xl border-2 border-choc bg-mustard" aria-hidden="true"></div>
+          <figure class="frame rotate-2">
+            {{img:images/hero.webp|네일요 디자이너 선생님 다섯 명을 그린 레트로 일러스트|block h-auto w-full rounded-2xl|eager}}
+          </figure>
+          {{img:images/stickers/polish.webp||sticker -left-6 -top-6 w-14 -rotate-12 sm:w-16}}
+          {{img:images/stickers/sun.webp||sticker -right-6 -top-8 w-20 animate-slow-spin sm:w-24}}
+          {{img:images/stickers/flower-pink.webp||sticker -bottom-8 -left-8 w-24 sm:w-28}}
+          {{img:images/stickers/sparkle-mustard.webp||sticker -bottom-4 -right-3 w-10}}
+        </div>
+      </div>
+    </section>
+
+    <div class="retro-stripes" aria-hidden="true"></div>
+
+    <!-- 2. 디자이너 -->
+    <section id="designers" class="relative mx-auto max-w-6xl scroll-mt-24 px-4 py-16" aria-labelledby="designers-title">
+      {{img:images/stickers/heart.webp||sticker right-6 top-10 hidden w-12 rotate-12 sm:block}}
+      <p class="eyebrow">Designers</p>
+      <h2 id="designers-title" class="section-title font-display">디자이너 선생님</h2>
+      <p class="mt-3 max-w-2xl">원하는 스타일에 맞는 선생님을 골라 예약하세요. 평점·리뷰 수는 네이버 예약 기준이에요.</p>
+      <div class="mt-12" hx-get="partials/designers.html" hx-trigger="revealed">
+        <p class="py-10 text-center font-semibold">선생님 소개를 불러오는 중…</p>
+      </div>
+    </section>
+
+    <!-- 3. 메뉴 & 가격 -->
+    <section id="menu" class="relative scroll-mt-24 overflow-hidden border-y-2 border-choc bg-mustard/25 py-16" aria-labelledby="menu-title">
+      <div class="halftone-dark pointer-events-none absolute inset-0" aria-hidden="true"></div>
+      <div class="relative mx-auto max-w-3xl px-4">
+        <div class="flex items-end justify-between gap-4">
+          <div>
+            <p class="eyebrow">Menu</p>
+            <h2 id="menu-title" class="section-title font-display">메뉴 &amp; 가격</h2>
+          </div>
+          {{img:images/stickers/nails.webp||w-36 shrink-0 rotate-3 sm:w-48}}
+        </div>
+
+        <div role="tablist" aria-label="시술 분류" class="mt-8 flex gap-2" data-tabs>
+          <button role="tab" id="tab-nail" aria-selected="true" aria-controls="menu-panel" class="tab" hx-get="partials/menu-nail.html" hx-target="#menu-panel">NAIL<span class="tab-sub">손</span></button>
+          <button role="tab" id="tab-pedi" aria-selected="false" aria-controls="menu-panel" tabindex="-1" class="tab" hx-get="partials/menu-pedi.html" hx-target="#menu-panel">PEDI<span class="tab-sub">발</span></button>
+          <button role="tab" id="tab-option" aria-selected="false" aria-controls="menu-panel" tabindex="-1" class="tab" hx-get="partials/menu-option.html" hx-target="#menu-panel">OPTION<span class="tab-sub">추가</span></button>
+        </div>
+
+        <div class="relative mt-4">
+          {{img:images/stickers/hand-bottle.webp||sticker -left-36 top-10 hidden w-32 -rotate-6 lg:block}}
+          {{img:images/stickers/stamp.webp||sticker -right-32 top-40 hidden w-28 rotate-12 lg:block}}
+          <div id="menu-panel" role="tabpanel" aria-labelledby="tab-nail" tabindex="0" aria-live="polite"
+               class="menu-board"
+               hx-get="partials/menu-nail.html" hx-trigger="revealed">
+            <p class="py-10 text-center font-semibold">메뉴판을 불러오는 중…</p>
+          </div>
+        </div>
+        <p class="mt-4 text-sm">* {{menu_note}}</p>
+      </div>
+    </section>
+
+    <!-- 4. 이달의 아트 -->
+    <section id="art" class="relative mx-auto max-w-6xl scroll-mt-24 px-4 py-16" aria-labelledby="art-title">
+      <p class="eyebrow">Monthly Art</p>
+      <h2 id="art-title" class="section-title font-display">이달의 아트</h2>
+      <p class="mt-3 max-w-2xl">매달 바뀌는 시즌 디자인을 가격대별로 골라보세요. 마음에 들었던 지난달 디자인도 받을 수 있어요{{last_month_note}}.</p>
+      <div class="mt-10 grid gap-8 md:grid-cols-2">{{art_cards}}
+      </div>
+      <a href="{{insta_url}}" target="_blank" rel="noopener" class="btn btn-ghost mt-8">{{insta_icon}} 이번 달 디자인은 인스타그램에서</a>
+    </section>
+
+    <!-- 5. 오시는 길 -->
+    <section id="visit" class="relative scroll-mt-24 overflow-hidden border-y-2 border-choc bg-teal py-16 text-white" aria-labelledby="visit-title">
+      <div class="halftone-light pointer-events-none absolute inset-0" aria-hidden="true"></div>
+      <div class="relative mx-auto max-w-6xl px-4">
+        <div class="flex flex-wrap items-end justify-between gap-4">
+          <div>
+            <p class="font-retro text-2xl text-cream">Visit</p>
+            <h2 id="visit-title" class="section-title font-display">오시는 길</h2>
+            <p class="mt-3 text-lg">수원역에서 내리면 정말 바로 앞이에요.</p>
+          </div>
+          {{img:images/stickers/rainbow.webp||w-48 sm:w-64}}
+        </div>
+
+        <div class="mt-10 grid gap-6 lg:grid-cols-[1.15fr_1fr]">
+          <!-- 3단계 길안내 -->
+          <div class="card relative flex flex-col p-6 text-choc sm:p-8">
+          <ol class="route flex-1" aria-label="수원역에서 오는 길">
+            <li class="route-step">
+              <span class="route-dot bg-mustard">{{train_icon}}</span>
+              <div>
+                <p class="route-no">STEP 1</p>
+                <p class="route-title">수원역 도착</p>
+                <p class="route-desc">수원역에서 내려 <strong>13번 출구</strong> 방향 안내를 따라와 주세요.</p>
+              </div>
+            </li>
+            <li class="route-step">
+              <span class="route-dot bg-burnt font-display text-2xl text-white">13</span>
+              <div>
+                <p class="route-no">STEP 2</p>
+                <p class="route-title">13번 출구로 나오기</p>
+                <p class="route-desc">출구로 나오면 바로 앞 건물이 <strong>아이메카</strong>예요.</p>
+              </div>
+            </li>
+            <li class="route-step">
+              <span class="route-dot bg-rose">{{shop_icon}}</span>
+              <div>
+                <p class="route-no">STEP 3</p>
+                <p class="route-title">아이메카 {{unit}}</p>
+                <p class="route-desc">{{address}}</p>
+              </div>
+            </li>
+          </ol>
+            <p class="mt-8 flex items-center gap-3 rounded-2xl border-2 border-dashed border-choc bg-mustard/30 p-4 font-semibold">
+              {{phone_icon}} <span>길이 헷갈리면 <a class="underline decoration-2 underline-offset-4" href="{{phone_href}}">{{phone}}</a>로 전화 주세요!</span>
+            </p>
+            {{img:images/stickers/daisy.webp||sticker -right-4 -top-5 w-16 rotate-12}}
+          </div>
+
+          <!-- 매장 정보 -->
+          <div class="card relative p-6 text-choc sm:p-8">
+            {{img:images/stickers/sun.webp||sticker -right-5 -top-6 w-20 animate-slow-spin}}
+            <h3 class="font-display text-3xl">매장 정보</h3>
+            <dl class="mt-5 space-y-4">{{info_rows}}
+            </dl>
+            <div class="mt-7 grid grid-cols-2 gap-3">
+              <a href="{{map_url}}" target="_blank" rel="noopener" class="btn btn-teal col-span-2">{{pin_icon}} 네이버 지도에서 길찾기</a>
+              {{phone_btn}}
+              <a href="{{insta_url}}" target="_blank" rel="noopener" class="btn btn-ghost">{{insta_icon}} 인스타</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 마지막 CTA -->
+    <section class="mx-auto max-w-6xl px-4 py-16">
+      <div class="card relative overflow-visible bg-rose px-6 py-12 text-center sm:py-16">
+        <div class="halftone-light absolute inset-0 rounded-3xl" aria-hidden="true"></div>
+        {{img:images/stickers/hand-reach.webp||sticker -left-2 -top-10 w-28 -rotate-12 sm:-left-6 sm:w-40}}
+        {{img:images/stickers/sparkle-mustard.webp||sticker right-8 top-6 w-10}}
+        {{img:images/stickers/heart.webp||sticker bottom-6 right-16 w-10 -rotate-12}}
+        <p class="font-display relative text-3xl sm:text-5xl">이번 달 손끝은 네일요에서</p>
+        <p class="relative mt-3 text-lg font-semibold">수원역 13번 출구 바로 앞 · {{hours_text}}</p>
+        <a href="{{booking_url}}" target="_blank" rel="noopener" class="btn btn-primary relative mt-8 text-lg">{{calendar_icon}} 지금 예약하기</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t-2 border-choc px-4 py-8 text-center text-sm">
+    {{img:images/stickers/logo-full.webp|네일요 NAILYO|mx-auto h-14 w-auto}}
+    <p class="mt-3">{{address}} · <a class="underline underline-offset-4" href="{{phone_href}}">{{phone}}</a> · <a class="underline underline-offset-4" href="{{insta_url}}" target="_blank" rel="noopener">{{insta_handle}}</a></p>
+    <p class="mt-1">가격 출처: 네일요 공식 메뉴판 ({{menu_checked}} 기준) · 디자이너 이미지는 일러스트예요.</p>
+  </footer>
+
+  <!-- 6. 모바일 하단 고정 CTA -->
+  <div class="fixed inset-x-3 bottom-3 z-40 md:hidden">
+    <div class="grid grid-cols-[1fr_1.6fr] gap-2 rounded-full border-2 border-choc bg-cream p-1.5 shadow-hard">
+      <a href="{{phone_href}}" class="btn btn-ghost !py-3">{{phone_icon}} 전화</a>
+      <a href="{{booking_url}}" target="_blank" rel="noopener" class="btn btn-primary !py-3">{{calendar_icon}} 예약하기</a>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,525 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>네일요 NAILYO — 수원역 네일샵</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&amp;family=Shrikhand&amp;family=Noto+Sans+KR:wght@400;500;700;900&amp;display=swap">
+<style>
+body{margin:0;background:#F3E9D2}
+a{color:#3B2A20}a:hover{color:#2A7F7A}
+.ripple{background:repeating-radial-gradient(circle at 70% 110%, #D9622B 0 34px, #E8A33D 34px 68px, #F3E9D2 68px 102px, #D97B8F 102px 136px, #2A7F7A 136px 170px)}
+.groovy{background-color:#E8A33D;background-image:radial-gradient(circle, #3B2A20 0 5px, #F3E9D2 5px 11px, #D9622B 11px 21px, #3B2A20 21px 23px, transparent 23px),radial-gradient(circle, #3B2A20 0 5px, #E8A33D 5px 11px, #D97B8F 11px 21px, #3B2A20 21px 23px, transparent 23px);background-size:72px 72px,72px 72px;background-position:0 0,36px 36px}
+.dots{background-image:radial-gradient(rgba(59,42,32,.16) 1.5px, transparent 1.8px);background-size:12px 12px}
+.halftone-rose{background-image:radial-gradient(#D97B8F 2px, transparent 2.4px);background-size:14px 14px}
+.stripes{background:linear-gradient(#D9622B 0 25%, #E8A33D 25% 50%, #D97B8F 50% 75%, #2A7F7A 75% 100%)}
+.rainbow-frame{box-shadow:0 0 0 2px #3B2A20, 0 0 0 9px #D9622B, 0 0 0 16px #E8A33D, 0 0 0 23px #D97B8F, 0 0 0 30px #2A7F7A, 0 0 0 32px #3B2A20}
+.rainbow-sm{box-shadow:0 0 0 2px #3B2A20, 0 0 0 6px #D9622B, 0 0 0 10px #E8A33D, 0 0 0 14px #2A7F7A, 0 0 0 16px #3B2A20}
+.btn{transition:transform .08s ease, box-shadow .08s ease;cursor:pointer}
+.btn:active{transform:translate(3px,3px);box-shadow:1px 1px 0 #3B2A20 !important}
+.lift{transition:transform .2s ease}
+.lift:hover{transform:translateY(-6px) rotate(-1deg)}
+.spin{animation:spin 24s linear infinite;transform-origin:center;transform-box:fill-box}
+@keyframes spin{to{transform:rotate(360deg)}}
+:focus-visible{outline:3px solid #2A7F7A;outline-offset:3px}
+@media (prefers-reduced-motion: reduce){.btn,.lift,.spin{transition:none;animation:none}}
+</style>
+</helmet>
+<div style="min-height: 100%; background: #F3E9D2; color: #3B2A20; font-family: 'Noto Sans KR', sans-serif; overflow: hidden">
+
+<!-- 상단 바 -->
+<header style="background: #3B2A20; color: #F3E9D2">
+<div style="max-width: 1240px; margin: 0 auto; padding: 12px 24px; display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap">
+<a href="#top" style="text-decoration: none; display: flex; align-items: baseline; gap: 10px; color: #F3E9D2">
+<span style="font-family: 'Shrikhand', cursive; font-size: 30px; color: #E8A33D">Nailyo</span>
+<span style="font-family: 'Black Han Sans', sans-serif; font-size: 17px; color: #F3E9D2">네일요</span>
+</a>
+<nav aria-label="주요 메뉴" style="display: flex; gap: 24px; flex-wrap: wrap; font-weight: 700; font-size: 15px">
+<a href="#designers" style="text-decoration: none; color: #F3E9D2">디자이너</a>
+<a href="#menu" style="text-decoration: none; color: #F3E9D2">메뉴판</a>
+<a href="#art" style="text-decoration: none; color: #F3E9D2">이달의 아트</a>
+<a href="#location" style="text-decoration: none; color: #F3E9D2">오시는 길</a>
+</nav>
+<a href="#booking" class="btn" style="text-decoration: none; background: #E8A33D; color: #3B2A20; font-weight: 700; font-size: 15px; padding: 9px 20px; border: 2px solid #F3E9D2; border-radius: 999px; box-shadow: 3px 3px 0 #D97B8F">네이버 예약</a>
+</div>
+</header>
+
+<!-- HERO : 70년대 물결 배경 + 시티팝 일러스트 -->
+<section id="top" class="ripple" style="position: relative; border-bottom: 3px solid #3B2A20">
+<div style="max-width: 1240px; margin: 0 auto; padding: 64px 24px 96px; display: flex; flex-wrap: wrap; align-items: center; gap: 56px">
+
+<div style="flex: 1 1 440px; min-width: 0; display: flex; flex-direction: column; gap: 18px; position: relative">
+<div style="background: #F3E9D2; border: 3px solid #3B2A20; border-radius: 28px; box-shadow: 10px 10px 0 #3B2A20; padding: 34px 32px 30px; display: flex; flex-direction: column; gap: 16px; position: relative">
+<div class="stripes" aria-hidden="true" style="position: absolute; left: 0; right: 0; top: 0; height: 18px; border-bottom: 3px solid #3B2A20; border-radius: 25px 25px 0 0"></div>
+<span style="margin-top: 10px; align-self: flex-start; font-weight: 900; font-size: 13px; letter-spacing: .18em; color: #2A7F7A">SINCE · 수원역 아이메카 · 13번 출구 앞</span>
+<h1 style="margin: 0; line-height: .95; display: flex; flex-direction: column">
+<span style="font-family: 'Shrikhand', cursive; font-weight: 400; font-size: clamp(56px, 8vw, 96px); color: #D9622B; text-shadow: 3px 3px 0 #3B2A20, 7px 7px 0 #E8A33D, 10px 10px 0 #3B2A20; transform: rotate(-5deg); transform-origin: left">Nailyo!</span>
+<span style="font-family: 'Black Han Sans', sans-serif; font-weight: 400; font-size: clamp(72px, 11vw, 132px); color: #3B2A20; text-shadow: 6px 6px 0 #D97B8F; margin-top: 10px; letter-spacing: -.02em">네일요</span>
+</h1>
+<p style="margin: 0; font-size: 21px; font-weight: 900; line-height: 1.5">매달 바뀌는 <span style="background: #E8A33D; padding: 0 6px; border: 2px solid #3B2A20">이달의 아트</span> 와<br><span style="background: #D97B8F; padding: 0 6px; border: 2px solid #3B2A20">연장</span> 전문 네일샵</p>
+<div style="display: flex; gap: 14px; flex-wrap: wrap; align-items: center; margin-top: 4px">
+<a id="booking" href="#booking" class="btn" style="text-decoration: none; background: #E8A33D; color: #3B2A20; font-weight: 900; font-size: 19px; padding: 16px 32px; border: 3px solid #3B2A20; border-radius: 999px; box-shadow: 5px 5px 0 #3B2A20">네이버 예약하기 →</a>
+<a href="#menu" class="btn" style="text-decoration: none; background: #F3E9D2; color: #3B2A20; font-weight: 700; font-size: 17px; padding: 14px 24px; border: 3px solid #3B2A20; border-radius: 999px; box-shadow: 4px 4px 0 #3B2A20">메뉴판 보기</a>
+</div>
+<span style="font-size: 12px; font-weight: 500">※ 네이버 예약 링크 준비 중</span>
+</div>
+</div>
+
+<div style="flex: 1 1 440px; min-width: 0; display: flex; justify-content: center; position: relative; padding: 32px">
+<div class="rainbow-frame" style="width: 100%; max-width: 460px; border-radius: 40px; overflow: hidden; background: #2A7F7A">
+<svg role="img" aria-label="손톱을 자랑하는 80년대 시티팝 느낌의 여성 일러스트" viewBox="0 0 240 280" style="display: block; width: 100%; height: auto">
+<rect width="240" height="280" fill="#2A7F7A"></rect>
+<circle cx="120" cy="140" r="100" fill="#E8A33D"></circle>
+<rect x="0" y="186" width="240" height="5" fill="#2A7F7A"></rect><rect x="0" y="202" width="240" height="7" fill="#2A7F7A"></rect><rect x="0" y="219" width="240" height="9" fill="#2A7F7A"></rect><rect x="0" y="237" width="240" height="12" fill="#2A7F7A"></rect>
+<g fill="#F3E9D2" stroke="#3B2A20" stroke-width="1.6" stroke-linejoin="round">
+<path d="M30 30 Q32 42 44 44 Q32 46 30 58 Q28 46 16 44 Q28 42 30 30 Z"></path>
+<path d="M206 70 Q208 78 216 80 Q208 82 206 90 Q204 82 196 80 Q204 78 206 70 Z"></path>
+<path d="M212 22 Q213 28 219 29 Q213 30 212 36 Q211 30 205 29 Q211 28 212 22 Z"></path>
+</g>
+<!-- 뒷머리 (긴 웨이브) -->
+<path d="M70 100 Q64 50 120 46 Q178 48 172 104 Q178 150 194 190 Q206 230 186 280 L54 280 Q34 230 46 190 Q62 150 70 100 Z" fill="#3B2A20" stroke="#3B2A20" stroke-width="2.5"></path>
+<path d="M52 200 Q64 222 54 250 M188 200 Q176 222 186 250 M60 160 Q70 176 64 196" fill="none" stroke="#D9622B" stroke-width="2.5" stroke-linecap="round" opacity=".8"></path>
+<!-- 목·옷 -->
+<path d="M106 194 L106 232 L134 232 L134 194 Z" fill="#F3E9D2" stroke="#3B2A20" stroke-width="2.5"></path>
+<path d="M106 206 Q120 216 134 206 L134 214 Q120 224 106 214 Z" fill="#D97B8F" opacity=".5"></path>
+<path d="M30 280 Q38 236 106 226 Q120 238 134 226 Q202 236 210 280 Z" fill="#D97B8F" stroke="#3B2A20" stroke-width="2.5"></path>
+<path d="M44 262 Q120 248 196 262 M38 274 Q120 260 202 274" fill="none" stroke="#F3E9D2" stroke-width="4"></path>
+<!-- 얼굴 -->
+<ellipse cx="74" cy="146" rx="7" ry="12" fill="#F3E9D2" stroke="#3B2A20" stroke-width="2.5"></ellipse>
+<ellipse cx="166" cy="146" rx="7" ry="12" fill="#F3E9D2" stroke="#3B2A20" stroke-width="2.5"></ellipse>
+<path d="M74 124 Q72 176 104 202 Q120 212 136 202 Q168 176 166 124 Q166 72 120 70 Q74 72 74 124 Z" fill="#F3E9D2" stroke="#3B2A20" stroke-width="2.5"></path>
+<circle cx="72" cy="168" r="8" fill="none" stroke="#E8A33D" stroke-width="3.5"></circle>
+<circle cx="168" cy="168" r="8" fill="none" stroke="#E8A33D" stroke-width="3.5"></circle>
+<!-- 눈 -->
+<path d="M86 136 Q98 128 111 135 Q111 154 98 157 Q86 153 86 136 Z" fill="#F3E9D2" stroke="#3B2A20" stroke-width="1.5"></path>
+<path d="M154 136 Q142 128 129 135 Q129 154 142 157 Q154 153 154 136 Z" fill="#F3E9D2" stroke="#3B2A20" stroke-width="1.5"></path>
+<ellipse cx="99" cy="145" rx="8.5" ry="11" fill="#D9622B"></ellipse><ellipse cx="141" cy="145" rx="8.5" ry="11" fill="#D9622B"></ellipse>
+<ellipse cx="99" cy="147" rx="4.5" ry="6" fill="#3B2A20"></ellipse><ellipse cx="141" cy="147" rx="4.5" ry="6" fill="#3B2A20"></ellipse>
+<circle cx="95" cy="140" r="3.5" fill="#F3E9D2"></circle><circle cx="137" cy="140" r="3.5" fill="#F3E9D2"></circle>
+<circle cx="103" cy="151" r="1.8" fill="#F3E9D2"></circle><circle cx="145" cy="151" r="1.8" fill="#F3E9D2"></circle>
+<path d="M82 136 Q96 124 113 133 M84 134 L77 129 M158 136 Q144 124 127 133 M156 134 L163 129" fill="none" stroke="#3B2A20" stroke-width="4.5" stroke-linecap="round"></path>
+<path d="M90 157 Q98 160 106 156 M150 157 Q142 160 134 156" fill="none" stroke="#3B2A20" stroke-width="1.5" stroke-linecap="round"></path>
+<path d="M86 118 Q98 112 110 116 M154 118 Q142 112 130 116" fill="none" stroke="#3B2A20" stroke-width="2.5" stroke-linecap="round"></path>
+<path d="M80 168 L84 162 M86 169 L90 163 M92 170 L96 164 M144 170 L148 164 M150 169 L154 163 M156 168 L160 162" stroke="#D97B8F" stroke-width="2.5" stroke-linecap="round"></path>
+<path d="M121 162 L118 170 L123 171" fill="none" stroke="#3B2A20" stroke-width="2" stroke-linecap="round"></path>
+<path d="M108 184 Q114 180 120 183 Q126 180 132 184 Q120 196 108 184 Z" fill="#D9622B" stroke="#3B2A20" stroke-width="1.8" stroke-linejoin="round"></path>
+<path d="M114 188 Q118 190 122 189" fill="none" stroke="#F3E9D2" stroke-width="1.5" stroke-linecap="round"></path>
+<!-- 앞머리 -->
+<path d="M70 132 Q66 62 124 58 Q174 60 172 118 Q158 86 132 82 Q118 104 84 110 Q74 118 70 132 Z" fill="#3B2A20"></path>
+<path d="M96 74 Q112 66 130 68 M140 74 Q156 80 162 96" fill="none" stroke="#D9622B" stroke-width="2.5" stroke-linecap="round"></path>
+<!-- 손 (네일 자랑) -->
+<g stroke="#3B2A20" stroke-width="2.5" stroke-linejoin="round">
+<rect x="150" y="196" width="16" height="50" rx="8" fill="#F3E9D2" transform="rotate(-40 158 221)"></rect>
+<rect x="170" y="152" width="16" height="74" rx="8" fill="#F3E9D2"></rect>
+<rect x="188" y="142" width="16" height="84" rx="8" fill="#F3E9D2"></rect>
+<rect x="206" y="148" width="16" height="78" rx="8" fill="#F3E9D2"></rect>
+<rect x="222" y="168" width="14" height="60" rx="7" fill="#F3E9D2"></rect>
+<path d="M166 280 Q158 236 168 212 L234 210 Q240 246 232 280 Z" fill="#F3E9D2"></path>
+<rect x="173" y="154" width="10" height="17" rx="5" fill="#D97B8F"></rect>
+<rect x="191" y="144" width="10" height="17" rx="5" fill="#D9622B"></rect>
+<rect x="209" y="150" width="10" height="17" rx="5" fill="#2A7F7A"></rect>
+<rect x="224" y="170" width="10" height="15" rx="5" fill="#E8A33D"></rect>
+</g>
+<path d="M170 214 H232" stroke="#F3E9D2" stroke-width="5"></path>
+<g fill="#F3E9D2"><rect x="175" y="157" width="2.5" height="6" rx="1"></rect><rect x="193" y="147" width="2.5" height="6" rx="1"></rect><rect x="211" y="153" width="2.5" height="6" rx="1"></rect></g>
+<g fill="#F3E9D2" stroke="#3B2A20" stroke-width="1.4" stroke-linejoin="round">
+<path d="M204 118 Q205 126 213 127 Q205 128 204 136 Q203 128 195 127 Q203 126 204 118 Z"></path>
+</g>
+</svg>
+</div>
+<!-- 스티커들 -->
+<div aria-hidden="true" class="spin" style="position: absolute; top: -6px; right: 0; width: 120px; height: 120px">
+<svg viewBox="0 0 120 120" style="width: 120px; height: 120px"><path d="M60 2 L70 20 L89 10 L90 31 L111 31 L103 50 L118 64 L100 74 L106 94 L85 93 L80 114 L63 101 L46 116 L39 96 L18 98 L22 77 L3 66 L19 52 L10 33 L31 31 L32 10 L51 19 Z" fill="#D97B8F" stroke="#3B2A20" stroke-width="3" stroke-linejoin="round"></path></svg>
+</div>
+<div style="position: absolute; top: 26px; right: 22px; width: 64px; height: 64px; display: flex; flex-direction: column; align-items: center; justify-content: center; transform: rotate(12deg); text-align: center; line-height: 1.1; pointer-events: none">
+<span style="font-size: 11px; font-weight: 900">이달의</span><span style="font-family: 'Black Han Sans', sans-serif; font-size: 18px">아트</span>
+</div>
+<div style="position: absolute; bottom: 4px; left: 0; background: #F3E9D2; border: 3px solid #3B2A20; border-radius: 999px; box-shadow: 4px 4px 0 #3B2A20; padding: 8px 18px; transform: rotate(-6deg); font-family: 'Black Han Sans', sans-serif; font-size: 20px">연장 전문 ✦</div>
+</div>
+</div>
+</section>
+
+<!-- 흐르는 띠 -->
+<div aria-hidden="true" style="background: #3B2A20; border-bottom: 3px solid #3B2A20; overflow: hidden; white-space: nowrap; padding: 12px 0; font-family: 'Shrikhand', cursive; font-size: 26px; color: #E8A33D">
+<span style="padding-left: 24px">Nail Art ✦ Gel ✦ Extension ✦ 이달의 아트 ✦ Pedi ✦ Nail Art ✦ Gel ✦ Extension ✦ 이달의 아트 ✦ Pedi ✦ Nail Art ✦ Gel ✦ Extension ✦</span>
+</div>
+
+<!-- 디자이너 : 앨범 재킷 카드 -->
+<section id="designers" class="groovy" style="border-bottom: 3px solid #3B2A20">
+<div style="max-width: 1240px; margin: 0 auto; padding: 84px 24px 96px; display: flex; flex-direction: column; gap: 48px">
+<div style="align-self: center; background: #F3E9D2; border: 3px solid #3B2A20; border-radius: 999px; box-shadow: 6px 6px 0 #3B2A20; padding: 16px 40px; text-align: center; display: flex; flex-direction: column; align-items: center">
+<span style="font-family: 'Shrikhand', cursive; font-size: 26px; color: #D9622B; line-height: 1.2">Our Designers</span>
+<h2 style="margin: 0; font-family: 'Black Han Sans', sans-serif; font-weight: 400; font-size: clamp(34px, 5vw, 50px); line-height: 1.15">디자이너 선생님</h2>
+<span style="font-size: 12px; font-weight: 700; margin-top: 4px">★ 평점·리뷰 수 2026.12 기준 (네이버 예약)</span>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(214px, 1fr)); gap: 44px 28px; padding: 0 12px">
+<sc-for list="{{ designers }}" as="d" hint-placeholder-count="5">
+<article class="lift" style="position: relative; display: flex; flex-direction: column; gap: 0; background: #F3E9D2; border: 3px solid #3B2A20; border-radius: 22px; box-shadow: 7px 7px 0 #3B2A20; overflow: hidden">
+<div style="position: relative; border-bottom: 3px solid #3B2A20; background: {{ d.bg }}">
+<svg role="img" aria-label="{{ d.alt }}" viewBox="0 0 240 280" style="display: block; width: 100%; height: auto">
+<rect width="240" height="280" fill="{{ d.bg }}"></rect>
+<circle cx="120" cy="140" r="96" fill="{{ d.sun }}"></circle>
+<rect x="0" y="184" width="240" height="5" fill="{{ d.bg }}"></rect><rect x="0" y="200" width="240" height="7" fill="{{ d.bg }}"></rect><rect x="0" y="217" width="240" height="9" fill="{{ d.bg }}"></rect><rect x="0" y="235" width="240" height="12" fill="{{ d.bg }}"></rect>
+<g fill="#F3E9D2" stroke="#3B2A20" stroke-width="1.6" stroke-linejoin="round">
+<path d="M28 28 Q30 40 42 42 Q30 44 28 56 Q26 44 14 42 Q26 40 28 28 Z"></path>
+<path d="M210 60 Q212 68 220 70 Q212 72 210 80 Q208 72 200 70 Q208 68 210 60 Z"></path>
+</g>
+
+<!-- 뒷머리 -->
+<sc-if value="{{ d.isCurly }}" hint-placeholder-val="{{ false }}">
+<g fill="{{ d.hair }}" stroke="#3B2A20" stroke-width="2.5"><circle cx="60" cy="92" r="30"></circle><circle cx="80" cy="60" r="30"></circle><circle cx="120" cy="48" r="30"></circle><circle cx="160" cy="60" r="30"></circle><circle cx="180" cy="92" r="30"></circle><circle cx="188" cy="128" r="30"></circle><circle cx="52" cy="128" r="30"></circle><circle cx="56" cy="164" r="28"></circle><circle cx="184" cy="164" r="28"></circle><circle cx="68" cy="196" r="24"></circle><circle cx="172" cy="196" r="24"></circle></g>
+</sc-if>
+<sc-if value="{{ d.isLong }}" hint-placeholder-val="{{ false }}">
+<g><path d="M70 100 Q64 50 120 46 Q178 48 172 104 Q178 150 194 190 Q206 230 186 280 L54 280 Q34 230 46 190 Q62 150 70 100 Z" fill="{{ d.hair }}" stroke="#3B2A20" stroke-width="2.5"></path><path d="M52 200 Q64 222 54 250 M188 200 Q176 222 186 250" fill="none" stroke="{{ d.shine }}" stroke-width="2.5" stroke-linecap="round"></path></g>
+</sc-if>
+<sc-if value="{{ d.isBob }}" hint-placeholder-val="{{ false }}">
+<path d="M62 150 Q56 60 120 56 Q184 60 178 150 Q180 196 168 206 L72 206 Q60 196 62 150 Z" fill="{{ d.hair }}" stroke="#3B2A20" stroke-width="2.5"></path>
+</sc-if>
+<sc-if value="{{ d.isPony }}" hint-placeholder-val="{{ true }}">
+<g fill="{{ d.hair }}" stroke="#3B2A20" stroke-width="2.5"><path d="M156 62 Q214 40 218 104 Q222 166 190 212 Q198 146 176 104 Z"></path><path d="M68 132 Q64 60 120 56 Q176 60 172 132 Z"></path></g>
+</sc-if>
+<sc-if value="{{ d.isWave }}" hint-placeholder-val="{{ false }}">
+<path d="M66 140 Q60 64 120 58 Q182 62 176 140 Q172 172 162 180 L78 180 Q68 172 66 140 Z" fill="{{ d.hair }}" stroke="#3B2A20" stroke-width="2.5"></path>
+</sc-if>
+
+<!-- 목·옷 -->
+<path d="M106 194 L106 232 L134 232 L134 194 Z" fill="#F3E9D2" stroke="#3B2A20" stroke-width="2.5"></path>
+<path d="M106 206 Q120 216 134 206 L134 214 Q120 224 106 214 Z" fill="#D97B8F" opacity=".5"></path>
+<path d="M30 280 Q38 236 106 226 Q120 238 134 226 Q202 236 210 280 Z" fill="{{ d.top }}" stroke="#3B2A20" stroke-width="2.5"></path>
+<path d="M44 262 Q120 248 196 262 M38 274 Q120 260 202 274" fill="none" stroke="{{ d.topLine }}" stroke-width="4"></path>
+
+<!-- 얼굴 -->
+<ellipse cx="74" cy="146" rx="7" ry="12" fill="#F3E9D2" stroke="#3B2A20" stroke-width="2.5"></ellipse>
+<ellipse cx="166" cy="146" rx="7" ry="12" fill="#F3E9D2" stroke="#3B2A20" stroke-width="2.5"></ellipse>
+<path d="M74 124 Q72 176 104 202 Q120 212 136 202 Q168 176 166 124 Q166 72 120 70 Q74 72 74 124 Z" fill="#F3E9D2" stroke="#3B2A20" stroke-width="2.5"></path>
+<path d="M86 136 Q98 128 111 135 Q111 154 98 157 Q86 153 86 136 Z" fill="#F3E9D2" stroke="#3B2A20" stroke-width="1.5"></path>
+<path d="M154 136 Q142 128 129 135 Q129 154 142 157 Q154 153 154 136 Z" fill="#F3E9D2" stroke="#3B2A20" stroke-width="1.5"></path>
+<ellipse cx="99" cy="145" rx="8.5" ry="11" fill="{{ d.eye }}"></ellipse><ellipse cx="141" cy="145" rx="8.5" ry="11" fill="{{ d.eye }}"></ellipse>
+<ellipse cx="99" cy="147" rx="4.5" ry="6" fill="#3B2A20"></ellipse><ellipse cx="141" cy="147" rx="4.5" ry="6" fill="#3B2A20"></ellipse>
+<circle cx="95" cy="140" r="3.5" fill="#F3E9D2"></circle><circle cx="137" cy="140" r="3.5" fill="#F3E9D2"></circle>
+<circle cx="103" cy="151" r="1.8" fill="#F3E9D2"></circle><circle cx="145" cy="151" r="1.8" fill="#F3E9D2"></circle>
+<path d="M82 136 Q96 124 113 133 M84 134 L77 129 M158 136 Q144 124 127 133 M156 134 L163 129" fill="none" stroke="#3B2A20" stroke-width="4.5" stroke-linecap="round"></path>
+<path d="M90 157 Q98 160 106 156 M150 157 Q142 160 134 156" fill="none" stroke="#3B2A20" stroke-width="1.5" stroke-linecap="round"></path>
+<path d="M86 118 Q98 112 110 116 M154 118 Q142 112 130 116" fill="none" stroke="#3B2A20" stroke-width="2.5" stroke-linecap="round"></path>
+<path d="M80 168 L84 162 M86 169 L90 163 M92 170 L96 164 M144 170 L148 164 M150 169 L154 163 M156 168 L160 162" stroke="#D97B8F" stroke-width="2.5" stroke-linecap="round"></path>
+<path d="M121 162 L118 170 L123 171" fill="none" stroke="#3B2A20" stroke-width="2" stroke-linecap="round"></path>
+<path d="{{ d.mouth }}" fill="{{ d.lip }}" stroke="#3B2A20" stroke-width="1.8" stroke-linejoin="round"></path>
+<path d="M114 188 Q118 190 122 189" fill="none" stroke="#F3E9D2" stroke-width="1.5" stroke-linecap="round"></path>
+
+<!-- 앞머리 + 소품 -->
+<sc-if value="{{ d.isCurly }}" hint-placeholder-val="{{ false }}">
+<g><g fill="{{ d.hair }}" stroke="#3B2A20" stroke-width="2.5"><circle cx="76" cy="108" r="16"></circle><circle cx="164" cy="108" r="16"></circle><circle cx="90" cy="86" r="22"></circle><circle cx="150" cy="86" r="22"></circle><circle cx="120" cy="78" r="24"></circle></g>
+<path d="M62 132 Q58 34 120 34 Q182 34 178 132" fill="none" stroke="#3B2A20" stroke-width="13"></path>
+<path d="M62 132 Q58 34 120 34 Q182 34 178 132" fill="none" stroke="#2A7F7A" stroke-width="7"></path>
+<rect x="48" y="118" width="26" height="42" rx="11" fill="#2A7F7A" stroke="#3B2A20" stroke-width="2.5"></rect>
+<rect x="166" y="118" width="26" height="42" rx="11" fill="#2A7F7A" stroke="#3B2A20" stroke-width="2.5"></rect>
+<circle cx="61" cy="139" r="6" fill="#E8A33D" stroke="#3B2A20" stroke-width="2"></circle><circle cx="179" cy="139" r="6" fill="#E8A33D" stroke="#3B2A20" stroke-width="2"></circle></g>
+</sc-if>
+<sc-if value="{{ d.isLong }}" hint-placeholder-val="{{ false }}">
+<g><path d="M70 132 Q66 62 124 58 Q174 60 172 118 Q158 86 132 82 Q118 104 84 110 Q74 118 70 132 Z" fill="{{ d.hair }}"></path>
+<path d="M96 74 Q112 66 130 68 M140 74 Q156 80 162 96" fill="none" stroke="{{ d.shine }}" stroke-width="2.5" stroke-linecap="round"></path>
+<circle cx="72" cy="170" r="9" fill="none" stroke="#E8A33D" stroke-width="3.5"></circle><circle cx="168" cy="170" r="9" fill="none" stroke="#E8A33D" stroke-width="3.5"></circle></g>
+</sc-if>
+<sc-if value="{{ d.isBob }}" hint-placeholder-val="{{ false }}">
+<g><path d="M70 122 Q72 64 120 62 Q168 64 170 122 Z" fill="{{ d.hair }}" stroke="#3B2A20" stroke-width="2.5"></path>
+<path d="M72 120 Q66 170 78 204 L90 204 Q80 160 86 122 Z M168 120 Q174 170 162 204 L150 204 Q160 160 154 122 Z" fill="{{ d.hair }}" stroke="#3B2A20" stroke-width="2.5"></path>
+<path d="M92 84 Q104 76 118 76" fill="none" stroke="{{ d.shine }}" stroke-width="3" stroke-linecap="round"></path>
+<g stroke="#3B2A20" stroke-width="2.5"><rect x="80" y="50" width="34" height="20" rx="9" fill="#3B2A20"></rect><rect x="126" y="50" width="34" height="20" rx="9" fill="#3B2A20"></rect><path d="M114 58 H126"></path></g>
+<path d="M86 56 L94 54 M132 56 L140 54" stroke="#F3E9D2" stroke-width="2.5" stroke-linecap="round"></path></g>
+</sc-if>
+<sc-if value="{{ d.isPony }}" hint-placeholder-val="{{ true }}">
+<g><path d="M70 124 Q74 70 120 66 Q166 70 170 124 Q156 96 138 90 Q130 108 110 96 Q96 110 76 108 Z" fill="{{ d.hair }}" stroke="#3B2A20" stroke-width="2.5"></path>
+<path d="M72 98 Q120 58 168 98" fill="none" stroke="#3B2A20" stroke-width="11"></path>
+<path d="M72 98 Q120 58 168 98" fill="none" stroke="#E8A33D" stroke-width="6"></path>
+<circle cx="164" cy="62" r="14" fill="#D97B8F" stroke="#3B2A20" stroke-width="2.5"></circle>
+<path d="M156 56 Q164 62 158 70 M170 54 Q164 62 172 68" fill="none" stroke="#3B2A20" stroke-width="1.8"></path>
+<path d="M196 110 Q204 140 196 170" fill="none" stroke="{{ d.shine }}" stroke-width="2.5" stroke-linecap="round"></path></g>
+</sc-if>
+<sc-if value="{{ d.isWave }}" hint-placeholder-val="{{ false }}">
+<g><path d="M70 128 Q68 70 112 62 Q168 60 172 126 Q160 98 140 100 Q150 84 128 80 Q108 96 90 96 Q78 104 70 128 Z" fill="{{ d.hair }}" stroke="#3B2A20" stroke-width="2.5"></path>
+<path d="M96 80 Q108 72 122 74" fill="none" stroke="{{ d.shine }}" stroke-width="2.5" stroke-linecap="round"></path>
+<ellipse cx="140" cy="56" rx="52" ry="18" fill="#D97B8F" stroke="#3B2A20" stroke-width="2.5" transform="rotate(14 140 56)"></ellipse>
+<rect x="150" y="30" width="6" height="12" rx="3" fill="#3B2A20" transform="rotate(14 153 36)"></rect>
+<circle cx="72" cy="166" r="6" fill="#F3E9D2" stroke="#3B2A20" stroke-width="2"></circle><circle cx="168" cy="166" r="6" fill="#F3E9D2" stroke="#3B2A20" stroke-width="2"></circle></g>
+</sc-if>
+</svg>
+<span style="position: absolute; left: 10px; top: 10px; font-family: 'Shrikhand', cursive; font-size: 15px; background: #F3E9D2; color: #3B2A20; border: 2px solid #3B2A20; border-radius: 999px; padding: 2px 10px">{{ d.no }}</span>
+</div>
+<!-- 스탬프 평점 -->
+<div aria-label="평점 {{ d.ratingText }}, 리뷰 {{ d.reviewsText }}개" style="position: absolute; top: 8px; right: 8px; width: 72px; height: 72px; border-radius: 50%; background: #E8A33D; border: 3px solid #3B2A20; outline: 2px dashed #3B2A20; outline-offset: -9px; transform: rotate(12deg); display: flex; flex-direction: column; align-items: center; justify-content: center; line-height: 1.05; box-shadow: 3px 3px 0 #3B2A20">
+<span style="font-size: 10px; font-weight: 900">★ 평점</span>
+<span style="font-family: 'Black Han Sans', sans-serif; font-size: 20px">{{ d.ratingText }}</span>
+<span style="font-size: 9px; font-weight: 900">리뷰 {{ d.reviewsText }}</span>
+</div>
+<div style="padding: 16px 16px 18px; display: flex; flex-direction: column; gap: 10px; flex-grow: 1">
+<div style="display: flex; align-items: baseline; gap: 8px">
+<h3 style="margin: 0; font-family: 'Black Han Sans', sans-serif; font-size: 28px; font-weight: 400">{{ d.name }}</h3>
+<span style="font-size: 13px; font-weight: 900; color: #2A7F7A">{{ d.title }}</span>
+</div>
+<p style="margin: 0; font-size: 14px; line-height: 1.6; flex-grow: 1">{{ d.intro }}</p>
+<div style="display: flex; flex-wrap: wrap; gap: 6px">
+<sc-for list="{{ d.tags }}" as="t" hint-placeholder-count="2">
+<span style="font-size: 12px; font-weight: 700; padding: 3px 10px; border: 2px solid #3B2A20; border-radius: 999px; background: {{ d.tagBg }}; color: #3B2A20"># {{ t }}</span>
+</sc-for>
+</div>
+<a href="#booking" class="btn" style="margin-top: 4px; text-decoration: none; text-align: center; background: #E8A33D; color: #3B2A20; font-weight: 900; font-size: 15px; padding: 12px 14px; border: 2px solid #3B2A20; border-radius: 999px; box-shadow: 4px 4px 0 #3B2A20">{{ d.name }} 선생님 예약</a>
+<span style="font-size: 11px; text-align: center">예약 링크 준비 중</span>
+</div>
+</article>
+</sc-for>
+</div>
+</div>
+</section>
+
+<!-- 메뉴 : 카세트테이프 차림표 -->
+<section id="menu" class="halftone-rose" style="background-color: #F3E9D2; border-bottom: 3px solid #3B2A20">
+<div style="max-width: 1000px; margin: 0 auto; padding: 88px 24px; display: flex; flex-direction: column; align-items: center; gap: 30px">
+<div style="width: 100%; box-sizing: border-box; background: #3B2A20; border: 3px solid #3B2A20; border-radius: 28px; padding: 18px; box-shadow: 10px 10px 0 #D9622B">
+<div style="background: #F3E9D2; border-radius: 16px; overflow: hidden; border: 3px solid #3B2A20">
+<div class="stripes" style="padding: 18px 24px; border-bottom: 3px solid #3B2A20; display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap">
+<div style="background: #F3E9D2; border: 3px solid #3B2A20; border-radius: 12px; padding: 8px 18px; display: flex; align-items: baseline; gap: 12px">
+<h2 style="margin: 0; font-family: 'Shrikhand', cursive; font-weight: 400; font-size: clamp(36px, 6vw, 54px); color: #D9622B; text-shadow: 2px 2px 0 #3B2A20; line-height: 1.1">Menu</h2>
+<span style="font-family: 'Black Han Sans', sans-serif; font-size: 22px">네일요 차림표</span>
+</div>
+<svg aria-hidden="true" viewBox="0 0 200 70" style="width: 200px; height: 70px">
+<rect x="2" y="2" width="196" height="66" rx="14" fill="#3B2A20"></rect>
+<circle cx="52" cy="35" r="22" fill="#F3E9D2"></circle><circle cx="148" cy="35" r="22" fill="#F3E9D2"></circle>
+<g class="spin"><circle cx="52" cy="35" r="10" fill="none" stroke="#3B2A20" stroke-width="4" stroke-dasharray="6 4"></circle></g>
+<g class="spin"><circle cx="148" cy="35" r="10" fill="none" stroke="#3B2A20" stroke-width="4" stroke-dasharray="6 4"></circle></g>
+<rect x="80" y="26" width="40" height="18" rx="3" fill="#D97B8F"></rect>
+</svg>
+</div>
+<div style="padding: 28px clamp(18px, 4vw, 44px) 30px; display: flex; flex-direction: column; gap: 24px">
+<div role="tablist" aria-label="메뉴 종류" style="display: flex; justify-content: center; gap: 12px; flex-wrap: wrap">
+<sc-for list="{{ tabs }}" as="tab" hint-placeholder-count="3">
+<sc-if value="{{ tab.selected }}" hint-placeholder-val="{{ false }}">
+<button id="{{ tab.domId }}" role="tab" aria-selected="true" aria-controls="menu-panel" onClick="{{ tab.pick }}" onKeyDown="{{ tab.key }}" class="btn" style="font-family: inherit; font-weight: 900; font-size: 16px; padding: 11px 22px; border: 3px solid #3B2A20; border-radius: 999px; color: #3B2A20; background: #E8A33D; box-shadow: 4px 4px 0 #3B2A20">{{ tab.label }}</button>
+</sc-if>
+<sc-if value="{{ tab.unselected }}" hint-placeholder-val="{{ true }}">
+<button id="{{ tab.domId }}" role="tab" aria-selected="false" aria-controls="menu-panel" onClick="{{ tab.pick }}" onKeyDown="{{ tab.key }}" class="btn" style="font-family: inherit; font-weight: 700; font-size: 16px; padding: 11px 22px; border: 3px solid #3B2A20; border-radius: 999px; color: #3B2A20; background: #F3E9D2; box-shadow: 2px 2px 0 #3B2A20">{{ tab.label }}</button>
+</sc-if>
+</sc-for>
+</div>
+<div id="menu-panel" role="tabpanel" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); column-gap: 48px; row-gap: 14px">
+<sc-for list="{{ items }}" as="m" hint-placeholder-count="7">
+<div style="display: flex; align-items: baseline; gap: 8px; font-size: 17px">
+<span style="font-weight: 700; white-space: nowrap">{{ m.item }}</span>
+<span aria-hidden="true" style="flex: 1 1 auto; min-width: 20px; border-bottom: 3px dotted #3B2A20; transform: translateY(-4px)"></span>
+<span style="font-weight: 900; white-space: nowrap; text-align: right">{{ m.priceText }}</span>
+</div>
+</sc-for>
+</div>
+<p style="margin: 0; text-align: center; font-size: 13px; border-top: 2px dashed #3B2A20; padding-top: 14px">가격은 네일요 공식 메뉴판 기준 · 2026.12 기준</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- 이달의 아트 : 옛날 포스터 -->
+<section id="art" style="background: #F3E9D2; border-bottom: 3px solid #3B2A20">
+<div style="max-width: 1240px; margin: 0 auto; padding: 88px 24px; display: flex; justify-content: center">
+<div class="rainbow-sm" style="width: 100%; max-width: 1000px; background: #F3E9D2; border-radius: 30px; padding: clamp(28px, 5vw, 56px); box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 40px; align-items: center">
+<div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+<span style="font-weight: 900; letter-spacing: .25em; font-size: 14px; color: #2A7F7A">MONTHLY NAIL ART</span>
+<h2 style="margin: 0; font-family: 'Black Han Sans', sans-serif; font-weight: 400; font-size: clamp(64px, 10vw, 120px); line-height: .95; color: #D9622B; text-shadow: 4px 4px 0 #3B2A20">이달의<br>아트</h2>
+<p style="margin: 0; align-self: flex-start; font-size: 18px; font-weight: 900; border: 3px solid #3B2A20; padding: 6px 14px; background: #E8A33D">매달 새 시즌 디자인 · 난이도별 단계 가격</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 16px; margin-top: 8px">
+<div style="border: 3px solid #3B2A20; border-radius: 18px; background: #D97B8F; box-shadow: 5px 5px 0 #3B2A20; padding: 16px 18px; display: flex; flex-direction: column; gap: 4px">
+<span style="font-family: 'Shrikhand', cursive; font-size: 22px">Hand · 손</span>
+<span style="font-family: 'Black Han Sans', sans-serif; font-size: 30px">39,000~65,000원</span>
+<span style="font-size: 13px; font-weight: 700">39,000 / 45,000 / 55,000 / 65,000원</span>
+</div>
+<div style="border: 3px solid #3B2A20; border-radius: 18px; background: #E8A33D; box-shadow: 5px 5px 0 #3B2A20; padding: 16px 18px; display: flex; flex-direction: column; gap: 4px">
+<span style="font-family: 'Shrikhand', cursive; font-size: 22px">Foot · 발</span>
+<span style="font-family: 'Black Han Sans', sans-serif; font-size: 30px">50,000~70,000원</span>
+<span style="font-size: 13px; font-weight: 700">50,000 / 60,000 / 70,000원</span>
+</div>
+</div>
+<a href="#booking" class="btn" style="align-self: flex-start; margin-top: 6px; text-decoration: none; background: #2A7F7A; color: #FFFFFF; font-weight: 900; font-size: 17px; padding: 14px 28px; border: 3px solid #3B2A20; border-radius: 999px; box-shadow: 5px 5px 0 #3B2A20">이달의 아트 예약하기</a>
+</div>
+<div style="flex: 0 1 320px; min-width: 0; display: flex; justify-content: center">
+<svg aria-hidden="true" viewBox="0 0 320 400" style="width: 100%; max-width: 320px; height: auto">
+<circle cx="160" cy="150" r="140" fill="#2A7F7A" stroke="#3B2A20" stroke-width="4"></circle>
+<circle cx="160" cy="150" r="116" fill="none" stroke="#F3E9D2" stroke-width="4"></circle>
+<g class="spin"><g stroke="#F3E9D2" stroke-width="8" stroke-linecap="round"><path d="M160 60 V240"></path><path d="M82 105 L238 195"></path><path d="M82 195 L238 105"></path></g>
+<g fill="#F3E9D2"><circle cx="160" cy="60" r="10"></circle><circle cx="160" cy="240" r="10"></circle><circle cx="82" cy="105" r="10"></circle><circle cx="238" cy="195" r="10"></circle><circle cx="82" cy="195" r="10"></circle><circle cx="238" cy="105" r="10"></circle></g></g>
+<g stroke="#3B2A20" stroke-width="4"><rect x="138" y="110" width="44" height="34" rx="5" fill="#3B2A20"></rect><rect x="130" y="142" width="60" height="12" rx="3" fill="#E8A33D"></rect><rect x="114" y="152" width="92" height="82" rx="22" fill="#D97B8F"></rect><circle cx="160" cy="193" r="22" fill="#F3E9D2"></circle></g>
+<path d="M152 193 l8 -13 l8 13 l-8 13 Z" fill="#D9622B"></path>
+<rect x="40" y="318" width="240" height="64" rx="10" fill="#D9622B" stroke="#3B2A20" stroke-width="4"></rect>
+<text x="160" y="362" text-anchor="middle" font-family="'Black Han Sans', sans-serif" font-size="34" fill="#F3E9D2">네일요 제일주의</text>
+</svg>
+</div>
+</div>
+</div>
+</section>
+
+<!-- 오시는 길 : 동네 안내판 지도 -->
+<section id="location" class="dots" style="background-color: #F3E9D2">
+<div style="max-width: 1240px; margin: 0 auto; padding: 88px 24px; display: flex; flex-wrap: wrap; gap: 40px; align-items: stretch">
+<div style="flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+<h2 style="margin: 0; display: flex; flex-direction: column; gap: 4px">
+<span style="font-family: 'Shrikhand', cursive; font-size: 28px; color: #D9622B">Find Us</span>
+<span style="font-family: 'Black Han Sans', sans-serif; font-size: clamp(36px, 5vw, 52px); font-weight: 400">오시는 길</span>
+</h2>
+<div style="background: #F3E9D2; border: 3px solid #3B2A20; border-radius: 18px; box-shadow: 6px 6px 0 #3B2A20; padding: 22px 24px; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 13px; font-weight: 900; color: #2A7F7A">위치</span><span style="font-size: 18px; font-weight: 900">수원역 아이메카 · 13번 출구 바로 앞 건물</span></div>
+<div style="display: flex; flex-direction: column; gap: 2px; border-top: 2px dashed #3B2A20; padding-top: 12px"><span style="font-size: 13px; font-weight: 900; color: #2A7F7A">주소</span><span style="font-size: 16px">준비 중</span></div>
+<div style="display: flex; flex-direction: column; gap: 2px; border-top: 2px dashed #3B2A20; padding-top: 12px"><span style="font-size: 13px; font-weight: 900; color: #2A7F7A">영업시간</span><span style="font-size: 16px">준비 중</span></div>
+<div style="display: flex; flex-direction: column; gap: 2px; border-top: 2px dashed #3B2A20; padding-top: 12px"><span style="font-size: 13px; font-weight: 900; color: #2A7F7A">연락처</span><span style="font-size: 16px">준비 중</span></div>
+</div>
+<div style="display: flex; gap: 12px; flex-wrap: wrap">
+<a href="#location" class="btn" style="text-decoration: none; background: #2A7F7A; color: #FFFFFF; font-weight: 900; font-size: 16px; padding: 13px 22px; border: 3px solid #3B2A20; border-radius: 999px; box-shadow: 4px 4px 0 #3B2A20">네이버 지도 (준비 중)</a>
+<a href="#booking" class="btn" style="text-decoration: none; background: #E8A33D; color: #3B2A20; font-weight: 900; font-size: 16px; padding: 13px 22px; border: 3px solid #3B2A20; border-radius: 999px; box-shadow: 4px 4px 0 #3B2A20">네이버 예약하기</a>
+</div>
+</div>
+<div style="flex: 1 1 520px; min-width: 0; background: #E8A33D; border: 3px solid #3B2A20; border-radius: 22px; box-shadow: 8px 8px 0 #3B2A20; padding: 14px; display: flex; flex-direction: column; gap: 10px">
+<div style="background: #3B2A20; color: #F3E9D2; border-radius: 10px; padding: 6px 14px; font-family: 'Black Han Sans', sans-serif; font-size: 20px; text-align: center">수원역 앞 동네 안내도</div>
+<svg role="img" aria-label="수원역 13번 출구 바로 앞 아이메카 건물에 네일요가 있다는 개념 안내도" viewBox="0 0 560 360" style="width: 100%; height: auto; display: block; border: 3px solid #3B2A20; border-radius: 10px; background: #F3E9D2">
+<rect width="560" height="360" fill="#F3E9D2"></rect>
+<path d="M0 40 H560" stroke="#3B2A20" stroke-width="4"></path><path d="M0 58 H560" stroke="#3B2A20" stroke-width="4"></path>
+<g stroke="#3B2A20" stroke-width="3"><path d="M20 36 V62 M50 36 V62 M80 36 V62 M110 36 V62 M140 36 V62 M170 36 V62 M200 36 V62 M230 36 V62 M260 36 V62 M290 36 V62 M320 36 V62 M350 36 V62 M380 36 V62 M410 36 V62 M440 36 V62 M470 36 V62 M500 36 V62 M530 36 V62"></path></g>
+<path d="M0 236 H560" stroke="#3B2A20" stroke-width="44"></path>
+<path d="M0 236 H560" stroke="#E8A33D" stroke-width="3" stroke-dasharray="20 14"></path>
+<path d="M300 76 V214" stroke="#3B2A20" stroke-width="28"></path>
+<g stroke="#3B2A20" stroke-width="3" stroke-linejoin="round">
+<rect x="30" y="86" width="240" height="110" rx="6" fill="#2A7F7A"></rect>
+<path d="M22 92 L150 70 L278 92 Z" fill="#D9622B"></path>
+<rect x="56" y="150" width="30" height="46" fill="#F3E9D2"></rect><rect x="214" y="150" width="30" height="46" fill="#F3E9D2"></rect>
+<rect x="340" y="80" width="190" height="130" rx="6" fill="#D97B8F"></rect>
+<rect x="356" y="96" width="34" height="26" fill="#F3E9D2"></rect><rect x="404" y="96" width="34" height="26" fill="#F3E9D2"></rect><rect x="452" y="96" width="34" height="26" fill="#F3E9D2"></rect>
+<rect x="356" y="134" width="34" height="26" fill="#E8A33D"></rect><rect x="404" y="134" width="34" height="26" fill="#F3E9D2"></rect><rect x="452" y="134" width="34" height="26" fill="#F3E9D2"></rect>
+<rect x="414" y="176" width="40" height="34" fill="#3B2A20"></rect>
+<circle cx="300" cy="196" r="20" fill="#E8A33D"></circle>
+</g>
+<text x="150" y="132" text-anchor="middle" font-family="'Black Han Sans', sans-serif" font-size="32" fill="#FFFFFF">수원역</text>
+<text x="300" y="203" text-anchor="middle" font-family="'Black Han Sans', sans-serif" font-size="18" fill="#3B2A20">13</text>
+<text x="500" y="200" text-anchor="middle" font-family="'Black Han Sans', sans-serif" font-size="15" fill="#3B2A20">아이메카</text>
+<g transform="translate(372 30)" stroke="#3B2A20" stroke-width="3"><path d="M0 70 Q-28 36 -28 22 A28 28 0 0 1 28 22 Q28 36 0 70 Z" fill="#D9622B"></path><circle cx="0" cy="22" r="10" fill="#F3E9D2"></circle></g>
+<g stroke="#3B2A20" stroke-width="3">
+<rect x="40" y="286" width="6" height="30" fill="#3B2A20"></rect><circle cx="43" cy="280" r="18" fill="#2A7F7A"></circle>
+<rect x="120" y="290" width="6" height="26" fill="#3B2A20"></rect><circle cx="123" cy="284" r="15" fill="#E8A33D"></circle>
+<rect x="470" y="286" width="6" height="30" fill="#3B2A20"></rect><circle cx="473" cy="280" r="18" fill="#D97B8F"></circle>
+<rect x="190" y="282" width="70" height="44" fill="#F3E9D2"></rect><path d="M184 284 L225 262 L266 284 Z" fill="#D9622B"></path>
+<rect x="340" y="282" width="80" height="44" fill="#F3E9D2"></rect><path d="M334 284 L380 262 L426 284 Z" fill="#2A7F7A"></path>
+</g>
+<rect x="330" y="10" width="0" height="0"></rect>
+</svg>
+<span style="font-size: 12px; font-weight: 700; text-align: center">※ 이해를 돕는 개념 안내도예요. 정확한 위치는 네이버 지도에서 확인해 주세요.</span>
+</div>
+</div>
+</section>
+
+<footer style="background: #3B2A20; color: #F3E9D2; border-top: 3px solid #3B2A20">
+<div class="stripes" aria-hidden="true" style="height: 14px"></div>
+<div style="max-width: 1240px; margin: 0 auto; padding: 36px 24px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px">
+<span style="font-family: 'Shrikhand', cursive; font-size: 36px; color: #E8A33D">Nailyo</span>
+<span style="font-size: 13px; color: #F3E9D2">네일요 · 수원역 아이메카 · 평점·가격 정보 2026.12 기준</span>
+</div>
+</footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":4300}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { tab: 'nail' };
+  }
+  renderVals() {
+    var won = function (p) {
+      if (Array.isArray(p)) return p.map(function (n) { return n.toLocaleString('ko-KR'); }).join(' / ') + '원';
+      return p.toLocaleString('ko-KR') + '원';
+    };
+    var menu = {
+      nail: [
+        { item: '케어+영양', price: 20000 },
+        { item: '남성 케어+영양', price: 30000 },
+        { item: '젤 원컬러', price: 35000 },
+        { item: '이달의 아트', price: [39000, 45000, 55000, 65000] },
+        { item: '파트무제한', price: 80000 },
+        { item: '연장 10P', price: 55000 },
+        { item: '연장 개당', price: 6000 }
+      ],
+      pedi: [
+        { item: '케어+영양', price: 30000 },
+        { item: '남성 케어+영양', price: 40000 },
+        { item: '젤 원컬러', price: 40000 },
+        { item: '내성발톱 케어 개당', price: 20000 },
+        { item: '내성발톱 교정 개당', price: 50000 },
+        { item: '이달의 아트', price: [50000, 60000, 70000] }
+      ],
+      option: [
+        { item: '랩핑 개당', price: 5000 },
+        { item: '얇은 손톱 빌더 추가', price: 10000 },
+        { item: '자석젤', price: 10000 },
+        { item: '그라데이션', price: 10000 },
+        { item: '프렌치', price: 20000 },
+        { item: '치크', price: 20000 },
+        { item: '파우더', price: 15000 },
+        { item: '컬러추가', price: 5000 },
+        { item: '아트변경', price: 5000 },
+        { item: '파츠변경', price: 5000 },
+        { item: '지난달 이달아', price: 5000 },
+        { item: '글리터', price: 5000 },
+        { item: '무광탑', price: 5000 },
+        { item: '자샵 젤 제거 개당', price: 1000 },
+        { item: '타샵 젤 제거 개당', price: 1500 },
+        { item: '타샵 풀파츠 젤 제거 개당', price: 2000 },
+        { item: '자샵 리페어 개당', price: 1000 },
+        { item: '타샵 리페어 개당', price: 3000 }
+      ]
+    };
+    var self = this;
+    var order = ['nail', 'pedi', 'option'];
+    var labels = { nail: 'A면 · NAIL 손', pedi: 'B면 · PEDI 발', option: '보너스 · OPTION' };
+    var tabs = order.map(function (id, i) {
+      var on = self.state.tab === id;
+      return {
+        domId: 'tab-' + id,
+        label: labels[id],
+        selected: on,
+        unselected: !on,
+        pick: function () { self.setState({ tab: id }); },
+        key: function (e) {
+          if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+          e.preventDefault();
+          var next = order[(i + (e.key === 'ArrowRight' ? 1 : order.length - 1)) % order.length];
+          self.setState({ tab: next });
+          var el = document.getElementById('tab-' + next);
+          if (el) el.focus();
+        }
+      };
+    });
+    var items = menu[this.state.tab].map(function (m) { return { item: m.item, priceText: won(m.price) }; });
+
+    var lipSmile = 'M108 184 Q114 180 120 183 Q126 180 132 184 Q120 196 108 184 Z';
+    var lipOpen = 'M108 183 Q120 179 132 183 Q128 198 120 198 Q112 198 108 183 Z';
+    var designers = [
+      { no: 'No.1', name: '수아', title: '디자이너', intro: '연장, 화려아트, 타샵아트까지 다양한 스타일 표현 가능', tags: ['연장', '화려아트'], rating: 4.95, reviews: 542,
+        style: 'curly', hair: '#D9622B', shine: '#E8A33D', top: '#2A7F7A', topLine: '#E8A33D', eye: '#2A7F7A', bg: '#D97B8F', sun: '#E8A33D', tagBg: '#D97B8F', lip: '#D9622B', mouth: lipOpen },
+      { no: 'No.2', name: '현경', title: '디자이너', intro: '연장·쉐입·스톤 화려아트 강점', tags: ['연장', '쉐입', '스톤아트'], rating: 4.96, reviews: 650,
+        style: 'long', hair: '#3B2A20', shine: '#D9622B', top: '#D97B8F', topLine: '#F3E9D2', eye: '#D9622B', bg: '#2A7F7A', sun: '#E8A33D', tagBg: '#E8A33D', lip: '#D9622B', mouth: lipSmile },
+      { no: 'No.3', name: '소현', title: '디자이너', intro: '자석네일 전문, 쉐입에 진심. 유행보다 고객님의 손과 분위기, 취향에 맞는 자연스러운 스타일', tags: ['자석네일', '쉐입'], rating: 4.94, reviews: 643,
+        style: 'bob', hair: '#D97B8F', shine: '#F3E9D2', top: '#E8A33D', topLine: '#D9622B', eye: '#3B2A20', bg: '#E8A33D', sun: '#D9622B', tagBg: '#F3E9D2', lip: '#D9622B', mouth: lipSmile },
+      { no: 'No.4', name: '유리', title: '디자이너', intro: '빠른 시술, 꼼꼼한 마무리. 디테일은 섬세하게, 다양한 아트', tags: ['빠른 시술', '꼼꼼한 마무리'], rating: 4.87, reviews: 485,
+        style: 'pony', hair: '#3B2A20', shine: '#D97B8F', top: '#D9622B', topLine: '#F3E9D2', eye: '#D97B8F', bg: '#D9622B', sun: '#E8A33D', tagBg: '#E8A33D', lip: '#D97B8F', mouth: lipOpen },
+      { no: 'No.5', name: '원장', title: '원장', intro: '원장 직접 시술 예약창 (타샵 제거 무료 이벤트 해당 X)', tags: ['원장 직접 시술'], rating: 5.0, reviews: 44,
+        style: 'wave', hair: '#3B2A20', shine: '#E8A33D', top: '#2A7F7A', topLine: '#D97B8F', eye: '#2A7F7A', bg: '#E8A33D', sun: '#D97B8F', tagBg: '#D97B8F', lip: '#D9622B', mouth: lipSmile }
+    ].map(function (d) {
+      return Object.assign({}, d, {
+        isCurly: d.style === 'curly', isLong: d.style === 'long', isBob: d.style === 'bob', isPony: d.style === 'pony', isWave: d.style === 'wave',
+        ratingText: d.rating % 1 === 0 ? d.rating.toFixed(1) : String(d.rating),
+        reviewsText: d.reviews.toLocaleString('ko-KR'),
+        alt: d.name + ' 선생님 레트로 일러스트 (실제 사진 아님)'
+      });
+    });
+    return { tabs: tabs, items: items, designers: designers };
+  }
+}
+</script>
+</body>
+</html>
